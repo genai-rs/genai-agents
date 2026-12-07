@@ -27,6 +27,6 @@ syn = { version = "3.0.10", features = ["full"] }
 # Without a version, so that publishing leaves it out: genai-agents depends on this crate.
 genai-agents = { path = "../genai-agents", features = ["macros"] }
 serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.154"
+serde_json = "1.0.156"
 schemars = "1.2.3"
 tokio = { version = "1.54.1", features = ["macros", "rt"] }
