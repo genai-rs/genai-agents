@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.2](https://github.com/genai-rs/genai-agents/compare/genai-agents-macros-v0.1.1...genai-agents-macros-v0.1.2) - 2026-12-07
+
+### Other
+
+- *(deps)* Update Rust crate serde_json to v1.0.157
+- *(deps)* Update rust patch updates
+- *(deps)* Update rust patch updates
+
 ## [0.1.1](https://github.com/genai-rs/genai-agents/compare/genai-agents-macros-v0.1.0...genai-agents-macros-v0.1.1) - 2026-11-19
 
 ### Other
