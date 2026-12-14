@@ -45,5 +45,5 @@ opentelemetry_sdk = "0.33.1"
 tracing-opentelemetry = "0.34.0"
 tracing-subscriber = { version = "0.3.23", default-features = false, features = ["registry"] }
 serde = { version = "1.0.229", features = ["derive"] }
-tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "time"] }
+tokio = { version = "1.54.2", features = ["macros", "rt-multi-thread", "time"] }
 tower = { version = "0.5.3", features = ["util"] }
