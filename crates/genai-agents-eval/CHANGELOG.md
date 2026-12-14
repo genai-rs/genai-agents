@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2](https://github.com/genai-rs/genai-agents/compare/genai-agents-eval-v0.3.1...genai-agents-eval-v0.3.2) - 2026-12-14
+
+### Other
+
+- *(deps)* Update Rust crate tokio to 1.54.2
+- *(deps)* Update Rust crate langfuse-ergonomic to 0.17.2
+- *(deps)* Update Rust crate serde_json to v1.0.157
+- *(deps)* Update rust patch updates
+- *(deps)* Update pre-1.0 Rust updates
+- *(deps)* Update rust patch updates
+
 ## [0.3.1](https://github.com/genai-rs/genai-agents/compare/genai-agents-eval-v0.3.0...genai-agents-eval-v0.3.1) - 2026-11-20
 
 ### Other
