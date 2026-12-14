@@ -590,7 +590,7 @@ dependencies = [
  "genai-agents-eval",
  "genai-agents-openai",
  "genai-agents-sqlite",
- "openai-client-base",
+ "openai-client-base 0.38.0+openai.2.3.0.20261207",
  "openai-ergonomic",
  "opentelemetry",
  "opentelemetry_sdk",
@@ -1515,13 +1515,23 @@ dependencies = [
  "openai-client-base-agents",
  "openai-client-base-assistants",
  "openai-client-base-chat",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
  "openai-client-base-finetuning",
  "openai-client-base-platform",
- "openai-client-base-realtime",
+ "openai-client-base-realtime 0.37.0",
  "openai-client-base-responses",
  "openai-client-base-tools",
  "openai-client-base-untagged",
+]
+
+[[package]]
+name = "openai-client-base"
+version = "0.38.0+openai.2.3.0.20261207"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "82ae9f09539197d7b5ddfc498bb26ec7840fadf55ca9f1c2a0b7d7baf3af65f2"
+dependencies = [
+ "openai-client-base-common 0.38.0+openai.2.3.0.20261207",
+ "openai-client-base-realtime 0.38.0+openai.2.3.0.20261207",
 ]
 
 [[package]]
@@ -1533,7 +1543,7 @@ dependencies = [
  "bon",
  "futures-core",
  "jiff 1.1.1",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
  "regex",
  "serde",
  "serde_json",
@@ -1552,7 +1562,7 @@ dependencies = [
  "bon",
  "futures-core",
  "jiff 1.1.1",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
  "regex",
  "serde",
  "serde_json",
@@ -1570,7 +1580,7 @@ dependencies = [
  "bon",
  "futures-core",
  "jiff 1.1.1",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
  "regex",
  "serde",
  "serde_json",
@@ -1589,7 +1599,7 @@ dependencies = [
  "bon",
  "futures-core",
  "jiff 1.1.1",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
  "regex",
  "serde",
  "serde_json",
@@ -1618,6 +1628,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "openai-client-base-common"
+version = "0.38.0+openai.2.3.0.20261207"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "54304b2af0770b09a5ee4f8fb4d65aeea75c7018e5aaac603cb9f265d7565913"
+dependencies = [
+ "bon",
+ "futures-core",
+ "jiff 1.1.1",
+ "regex",
+ "serde",
+ "serde_json",
+ "serde_repr",
+ "serde_with",
+ "timvw-rust-runtime",
+ "url",
+]
+
+[[package]]
 name = "openai-client-base-finetuning"
 version = "0.37.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1626,7 +1654,7 @@ dependencies = [
  "bon",
  "futures-core",
  "jiff 1.1.1",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
  "regex",
  "serde",
  "serde_json",
@@ -1645,7 +1673,7 @@ dependencies = [
  "bon",
  "futures-core",
  "jiff 1.1.1",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
  "regex",
  "serde",
  "serde_json",
@@ -1664,7 +1692,26 @@ dependencies = [
  "bon",
  "futures-core",
  "jiff 1.1.1",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
+ "regex",
+ "serde",
+ "serde_json",
+ "serde_repr",
+ "serde_with",
+ "timvw-rust-runtime",
+ "url",
+]
+
+[[package]]
+name = "openai-client-base-realtime"
+version = "0.38.0+openai.2.3.0.20261207"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "262171a7eea105010e8f6cc92df1045f655a1ee7079fdba1d9bf742b3c7ef926"
+dependencies = [
+ "bon",
+ "futures-core",
+ "jiff 1.1.1",
+ "openai-client-base-common 0.38.0+openai.2.3.0.20261207",
  "regex",
  "serde",
  "serde_json",
@@ -1683,7 +1730,7 @@ dependencies = [
  "bon",
  "futures-core",
  "jiff 1.1.1",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
  "regex",
  "serde",
  "serde_json",
@@ -1702,7 +1749,7 @@ dependencies = [
  "bon",
  "futures-core",
  "jiff 1.1.1",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
  "regex",
  "serde",
  "serde_json",
@@ -1722,10 +1769,10 @@ dependencies = [
  "futures-core",
  "jiff 1.1.1",
  "openai-client-base-chat",
- "openai-client-base-common",
+ "openai-client-base-common 0.37.0",
  "openai-client-base-finetuning",
  "openai-client-base-platform",
- "openai-client-base-realtime",
+ "openai-client-base-realtime 0.37.0",
  "openai-client-base-responses",
  "regex",
  "serde",
@@ -1747,7 +1794,7 @@ dependencies = [
  "gloo-timers",
  "http",
  "http-body",
- "openai-client-base",
+ "openai-client-base 0.37.0",
  "opentelemetry",
  "opentelemetry-otlp",
  "opentelemetry_sdk",
