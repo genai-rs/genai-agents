@@ -38,7 +38,7 @@ serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
 thiserror = "2.0.21"
 tokio = { version = "1.54.2", default-features = false, features = ["sync"] }
-tracing = "0.1.44"
+tracing = "0.1.45"
 
 [target.'cfg(not(target_family = "wasm"))'.dependencies]
 tokio = { version = "1.54.2", default-features = false, features = ["sync", "time"] }
@@ -54,7 +54,7 @@ schemars = "1.2.3"
 
 [target.'cfg(not(target_family = "wasm"))'.dev-dependencies]
 tokio = { version = "1.54.2", features = ["macros", "rt", "rt-multi-thread", "time"] }
-tracing-subscriber = { version = "0.3.23", default-features = false, features = ["registry"] }
+tracing-subscriber = { version = "0.3.24", default-features = false, features = ["registry"] }
 
 # `tests/wasm.rs`, run in Node.js with wasm-bindgen-test-runner.
 [target.'cfg(target_family = "wasm")'.dev-dependencies]
