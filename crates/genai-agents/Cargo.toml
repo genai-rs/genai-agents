@@ -59,5 +59,5 @@ tracing-subscriber = { version = "0.3.24", default-features = false, features = 
 # `tests/wasm.rs`, run in Node.js with wasm-bindgen-test-runner.
 [target.'cfg(target_family = "wasm")'.dev-dependencies]
 gloo-timers = { version = "0.4.1", features = ["futures"] }
-wasm-bindgen-futures = "0.4.80"
-wasm-bindgen-test = "0.3.80"
+wasm-bindgen-futures = "0.4.81"
+wasm-bindgen-test = "0.3.81"
